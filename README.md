@@ -26,7 +26,7 @@ A lightweight Python-based utility designed to bridge the gap between your datab
 
 ### Dependencies
 Install the required Python packages:
-pip install fdb pymysql
+```pip install fdb pymysql```
 
 ## How It Works
 Scanning: On startup, the app loads all db_*.py modules found in the application folder.
@@ -47,16 +47,16 @@ Generate: Click Generate AI Context.
 Copy: Click Copy to Clipboard and paste the result into your AI chat.
 
 ## Project Structure
-main.py: The core GUI application and logic controller.
+* main.py: The core GUI application and logic controller.
 
-db_firebird.py: Driver for Firebird database connection and metadata extraction.
+* db_firebird.py: Driver for Firebird database connection and metadata extraction.
 
-db_mysql.py: Driver for MySQL database connection and metadata extraction.
+* db_mysql.py: Driver for MySQL database connection and metadata extraction.
 
-config.ini: Automatically generated file for persistent settings.
+* config.ini: Automatically generated file for persistent settings.
 
 ## Example Prompt Output
-Plaintext
+```
 Database: MySQL 8.0.32
 
 Table: USERS — System users table
@@ -68,3 +68,4 @@ Table: ORDERS — Customer orders
 - ID (int, PK)
 - USER_ID (int) — Foreign key to USERS
 - TOTAL (decimal(10,2))
+```
