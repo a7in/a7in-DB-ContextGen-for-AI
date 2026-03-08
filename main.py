@@ -207,9 +207,9 @@ class DBContextApp:
     def copy_to_clipboard(self):
         self.root.clipboard_clear()
         self.root.clipboard_append(self.txt_output.get("1.0", tk.END))
-        messagebox.showinfo("Info", "Copied to clipboard")
 
 if __name__ == "__main__":
     root = tk.Tk()
     app = DBContextApp(root)
+
     root.mainloop()
